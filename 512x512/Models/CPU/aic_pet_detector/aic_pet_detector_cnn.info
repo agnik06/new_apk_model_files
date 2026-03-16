@@ -1,0 +1,10 @@
+{
+	"version_id": "V2",
+	"tag" : "2.16_MULTIFRAME",
+	"model_type" : "cpu",
+	"precision" : "float32",
+	"latency" : "0",
+	"compiler" : "snapcpu",
+	"model_path" : "/vendor/etc/saiv/image_understanding/db/aic_pet_detector/01_5_Preview_PetDetector_v2.16.onnx",
+	"resolution" : "512"
+}

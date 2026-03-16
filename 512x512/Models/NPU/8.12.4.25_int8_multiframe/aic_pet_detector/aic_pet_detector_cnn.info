@@ -1,0 +1,10 @@
+{
+	"version_id": "V2_MULTI_FRAME",
+	"tag" : "2.16_MULTIFRAME",
+	"model_type" : "npu",
+	"precision" : "qasymm8",
+	"latency" : "0",
+	"compiler" : "8.12.4.25",
+	"model_path" : "/vendor/etc/saiv/image_understanding/db/aic_pet_detector/01_5_Preview_PetDetector_v2.16.tflite",
+	"resolution" : "512"
+}
